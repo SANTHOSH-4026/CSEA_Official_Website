@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Member Login</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root { /* Light theme */
+            --bg-color: #f3f4f6;
+            --text-color: #111827;
+        }
+        .dark { /* Dark theme */
+            --bg-color: #111827;
+            --text-color: #e5e7eb;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="flex items-center justify-center h-screen">
+    <div class="text-center">
+        <h1 class="text-4xl font-bold mb-4">Member Login</h1>
+        <p class="text-lg mb-8">This is the placeholder for the member login page.</p>
+        <a href="/" class="text-blue-500 hover:underline text-lg">← Back to Home</a>
+    </div>
+    <script>
+        // Apply theme from localStorage to maintain consistency with the main app
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+</body>
+</html>

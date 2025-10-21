@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-g" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSEA Official Website</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --color-brand-primary: 20 184 166; /* Teal 500 */
+        --color-brand-secondary: 96 165 250; /* Blue 400 */
+        --color-base-100: 255 255 255;   /* White */
+        --color-base-200: 243 244 246;   /* Gray 100 */
+        --color-text-primary: 17 24 39;   /* Gray 900 */
+        --color-text-secondary: 75 85 99;   /* Gray 600 */
+      }
+      .dark {
+        --color-brand-primary: 20 184 166;
+        --color-brand-secondary: 96 165 250;
+        --color-base-100: 31 41 55;   /* Gray 800 */
+        --color-base-200: 17 24 39;   /* Gray 900 */
+        --color-text-primary: 229 231 235; /* Gray 200 */
+        --color-text-secondary: 156 163 175; /* Gray 400 */
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': 'rgb(var(--color-brand-primary) / <alpha-value>)',
+              'brand-primary-dark': '#0d9488',
+              'brand-secondary': 'rgb(var(--color-brand-secondary) / <alpha-value>)',
+              'brand-secondary-dark': '#3b82f6',
+              'base-100': 'rgb(var(--color-base-100) / <alpha-value>)',
+              'base-200': 'rgb(var(--color-base-200) / <alpha-value>)',
+              'text-primary': 'rgb(var(--color-text-primary) / <alpha-value>)',
+              'text-secondary': 'rgb(var(--color-text-secondary) / <alpha-value>)',
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
